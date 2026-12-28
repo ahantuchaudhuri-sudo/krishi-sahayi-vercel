@@ -1,0 +1,38 @@
+{
+  "name": "krishi-sahayi",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Krishi Sahayi - farm-direct marketplace for Chennai with cash on delivery, seller listings and order tracking.",
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "vite",
+    "dev:api": "node --watch server/local.js",
+    "build": "vite build",
+    "start": "node server/local.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@clerk/express": "^2.0.0",
+    "@clerk/react": "^6.17.0",
+    "@fontsource-variable/geist": "5.3.0",
+    "@fontsource-variable/plus-jakarta-sans": "5.3.0",
+    "@tanstack/react-query": "5.101.4",
+    "@vercel/blob": "^3.0.0",
+    "express": "^5.1.0",
+    "lucide-react": "1.27.0",
+    "mongodb": "^6.18.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-router-dom": "7.18.4",
+    "sonner": "2.0.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "4.3.3",
+    "@vitejs/plugin-react": "6.0.4",
+    "tailwindcss": "4.3.3",
+    "vite": "8.1.5"
+  }
+}
