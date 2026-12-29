@@ -1,1 +1,0 @@
-# krishi-sahayi-vercel
