@@ -1,3 +1,39 @@
+
+
+
+
+<img width="1468" height="836" alt="Screenshot 2026-12-30 at 1 58 09 AM" src="https://github.com/user-attachments/assets/fa81f8c6-acee-4f72-8c9a-d57e9e8bb781" />
+
+
+
+
+
+
+<img width="1451" height="828" alt="Screenshot 2026-12-30 at 1 57 04 AM" src="https://github.com/user-attachments/assets/f34cc9bd-b8e5-43ff-95e4-835fb32d0497" />
+
+
+
+
+
+
+
+<img width="1444" height="749" alt="Screenshot 2026-12-30 at 1 56 26 AM" src="https://github.com/user-attachments/assets/dd11aa2b-5976-4446-ba05-37c424ddaa9b" />
+
+
+
+
+
+[Live Demo] (https://krishi-sahayi-vercel-git-main-xyz-3e60.vercel.app)
+
+
+
+
+
+
+
+
+
+
 # Krishi Sahayi
 
 Krishi Sahayi is a farm-direct marketplace website for browsing produce, managing a cart, placing orders and managing seller listings.
